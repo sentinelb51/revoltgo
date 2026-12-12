@@ -3,7 +3,7 @@ module github.com/sentinelb51/revoltgo
 go 1.27
 
 require (
-	github.com/klauspost/compress v1.19.2
+	github.com/klauspost/compress v1.20.2
 	github.com/lxzan/gws v1.10.1
 	github.com/oklog/ulid/v2 v2.1.2
 	github.com/quic-go/quic-go v0.61.0
